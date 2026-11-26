@@ -183,16 +183,20 @@ The analysis is written in Python (pandas, numpy, matplotlib) inside a Quarto re
 |---|---|
 | `README.md` | Project overview, audience, insights, and narrative plan |
 | `index.qmd` | The report: news-style written data story with the full, reproducible analysis (Python). It is the website's home page, as in the course template |
-| `presentation.qmd` | Quarto RevealJS narrative presentation |
+| `presentation.qmd` | Quarto RevealJS narrative presentation (source of the slides) |
+| `presentation.html` | The slides, rendered as one self-contained file: open it in any browser (13 slides: title, 10 story points, the dumbbell on its own slide, and a sources slide) |
+| `index.html` | The report, rendered as one self-contained file with the charts built in |
 | `data/` | The seven Our World in Data files used in the analysis: `life-expectancy.csv`, `gdp-per-capita-maddison-project-database.csv`, `annual-healthcare-expenditure-per-capita.csv`, `child-mortality.csv`, `gini-coefficient.csv`, `share-of-population-with-improved-sanitation-faciltities.csv`, `mean-years-of-schooling-long-run.csv` |
 | `STORYBOARD.md` | Milestone 4: story point cards, Aha moment, narrative arc, open points |
 | `VISUAL_DRAFTS.md` | Milestone 3: audit of each visual draft and notes for the final versions |
 | `PLANNING_NOTES.md` | The team's Week 8 to 10 planning text in full, with where each part lives now |
-| `figures/` | PNG drafts of the visuals (produced by `index.qmd` and the scripts) |
+| `figures/` | PNGs of the visuals used in the report and slides (produced by `index.qmd` and the scripts) |
 | `visual_*.py` | Standalone scripts for the draft visuals (each one reads the CSVs in `data/`) |
 | `_quarto.yml` | Website configuration (report and presentation pages) |
 
-**To render the report:** install the packages with `python -m pip install pandas numpy matplotlib jupyter`, then run `quarto render` from the repository root. This builds the website into `_site/`; open `_site/index.html` for the report and `_site/presentation.html` for the slides. The report needs the `data/` folder next to it and stops with a clear message if the folder or a file is missing.
+**To read the project:** open `index.html` (report) and `presentation.html` (slides) in a browser. No setup is needed.
+
+**To render it again:** install the packages with `python -m pip install pandas numpy matplotlib jupyter`, then run `quarto render` from the repository root. This builds the website into `_site/`; open `_site/index.html` for the report and `_site/presentation.html` for the slides. The report needs the `data/` folder next to it and stops with a clear message if the folder or a file is missing.
 
 **Final deliverables:**
 - A reproducible Quarto HTML report presented in news-article form.
@@ -201,15 +205,20 @@ The analysis is written in Python (pandas, numpy, matplotlib) inside a Quarto re
 
 ## Project Status and Next Steps
 
-**Current stage:** Data story development and refinement.
+**Current stage:** Presentation ready; final report in progress. The slides (`presentation.qmd`) are finished and are presented in class on 27 November. The report (`index.qmd`) is complete as a draft and is being finalised.
 
-Our next steps are to:
-1. Render and review `index.qmd`, then move its charts into the presentation.
-2. Confirm the final main insight using the analysis.
-3. Review how strong the evidence is for each factor (child mortality and sanitation show clearer links than schooling and inequality), and decide which to feature in the final story.
-4. Develop the main visualizations.
-5. Draft the news-style report and narrative presentation.
-6. Review the story for clarity and accessibility to nontechnical audiences.
+What is done:
+1. The main insight is confirmed: five countries live about 5 to 7 years longer than their income predicts, despite very different healthcare spending.
+2. The analysis covers income, healthcare spending, child mortality, sanitation, schooling and inequality. Child mortality and sanitation show clearer links than schooling and inequality, and no single factor explains all five countries.
+3. The narrative slides follow the storyboard, with a source line and a link to the next story point on each slide.
+4. The report reads without code in the main text; the full code is in an appendix at the end.
+
+What is left:
+- Present the story in class and collect feedback.
+- Finalise the written report: improve the explanations of each chart, check references and data sources, and fix any details from the feedback.
+- Clean the repository (remove unused files), check that both HTML files open and look right in a local browser, and push the final commit by the deadline.
+- Decide whether to publish the report on the web.
+- Possible next step: look closer at individual countries and at factors we could not test (for example healthcare access).
 
 ## Milestone status
 
@@ -218,7 +227,9 @@ Our next steps are to:
 | 1 Pitch | Done | Data, topic, team, repository |
 | 2 Main insight | Done | Audience, insights and main insight in this README |
 | 3 Visual drafts | Done | `VISUAL_DRAFTS.md`, `index.qmd`, `figures/` |
-| 4 Storyboard | Drafted, team to approve | `STORYBOARD.md`, slide titles in `presentation.qmd` |
+| 4 Storyboard | Done | `STORYBOARD.md`; the slides in `presentation.qmd` follow it |
+| 5 Presentation | Slides finished; presented 27 November | `presentation.qmd`, `presentation.html` |
+| 6 Final report | In progress | `index.qmd`, `index.html`; repository clean-up and final commit still to do |
 
 ## Key Takeaway
 
