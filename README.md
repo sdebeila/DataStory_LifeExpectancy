@@ -205,20 +205,16 @@ The analysis is written in Python (pandas, numpy, matplotlib) inside a Quarto re
 
 ## Project Status and Next Steps
 
-**Current stage:** Presentation ready; final report in progress. The slides (`presentation.qmd`) are finished and are presented in class on 27 November. The report (`index.qmd`) is complete as a draft and is being finalised.
+**Current stage:** Final version. The slides were presented in class on 27 November, and the written report is complete and ready for final submission (deadline 31 December 2026).
 
-What is done:
-1. The main insight is confirmed: five countries live about 5 to 7 years longer than their income predicts, despite very different healthcare spending.
+What the project delivers:
+1. The main insight: five countries live about 5 to 7 years longer than their income predicts, despite very different healthcare spending.
 2. The analysis covers income, healthcare spending, child mortality, sanitation, schooling and inequality. Child mortality and sanitation show clearer links than schooling and inequality, and no single factor explains all five countries.
-3. The narrative slides follow the storyboard, with a source line and a link to the next story point on each slide.
-4. The report reads without code in the main text; the full code is in an appendix at the end.
+3. A section on Bangladesh, the country that none of our tested factors explains, with possible explanations from published research clearly marked as untested.
+4. A news-style report (`index.qmd`, rendered as `index.html`) that reads without code, with each chart explained, a reference list for all data sources, and the full code in an appendix.
+5. Narrative slides (`presentation.qmd`, rendered as `presentation.html`) that follow the storyboard.
 
-What is left:
-- Present the story in class and collect feedback.
-- Finalise the written report: improve the explanations of each chart, check references and data sources, and fix any details from the feedback.
-- Clean the repository (remove unused files), check that both HTML files open and look right in a local browser, and push the final commit by the deadline.
-- Decide whether to publish the report on the web.
-- Possible next step: look closer at individual countries and at factors we could not test (for example healthcare access).
+Possible next steps beyond this course: test the Bangladesh explanations (vaccination coverage, community health workers, fertility) across many countries, and look closer at individual countries.
 
 ## Milestone status
 
@@ -228,8 +224,8 @@ What is left:
 | 2 Main insight | Done | Audience, insights and main insight in this README |
 | 3 Visual drafts | Done | `VISUAL_DRAFTS.md`, `index.qmd`, `figures/` |
 | 4 Storyboard | Done | `STORYBOARD.md`; the slides in `presentation.qmd` follow it |
-| 5 Presentation | Slides finished; presented 27 November | `presentation.qmd`, `presentation.html` |
-| 6 Final report | In progress | `index.qmd`, `index.html`; repository clean-up and final commit still to do |
+| 5 Presentation | Done (presented 27 November) | `presentation.qmd`, `presentation.html` |
+| 6 Final report | Done | `index.qmd`, `index.html`, references and code appendix included |
 
 ## Key Takeaway
 
