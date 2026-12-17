@@ -63,10 +63,10 @@ Source: Our World in Data (UN WPP; Maddison Project 2023), 2022
 :::
 
 ::: {.notes}
-Card 4, Aha moment. Cuba, Nicaragua, Bangladesh, Lebanon and Cape Verde live roughly 5 to 7 years longer than their income predicts. Explain that the gap is observed minus model-predicted life expectancy. Some uncertain country estimates were excluded from the ranking. Next, compare observed and predicted values directly.
+Card 4, Aha moment. Cuba, Nicaragua, Bangladesh, Lebanon and Cape Verde live roughly 5 to 7 years longer than their income predicts. Explain that the gap is observed minus model-predicted life expectancy. Some uncertain country estimates were excluded from the ranking. The blue dot on the line is the expected value for each country's income, the orange dot is the actual value, and the line between them is the gap. Next, zoom in on these gaps.
 :::
 
-## The gap is observed minus predicted life expectancy
+## The gap: observed minus predicted
 
 ![](figures/visual_dumbbell_expected.png){fig-align="center" width="76%"}
 
@@ -77,7 +77,7 @@ Source: Our World in Data (UN WPP; Maddison Project 2023), 2022
 :::
 
 ::: {.notes}
-Explain how to read the two endpoints for each country. These are differences relative to a statistical trend, not evidence that income causes a particular life expectancy. Transition: how uncommon are such large positive gaps?
+Explain how to read the two endpoints for each country. The grey rows are well-known countries for comparison: China and India are close to their expected values, while the United States, Kenya and South Africa are below. So beating the odds is not what a typical country does. These are differences relative to a statistical trend, not evidence that income causes a particular life expectancy. Transition: how uncommon are such large positive gaps?
 :::
 
 ## Large positive gaps are uncommon
